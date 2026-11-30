@@ -125,6 +125,9 @@ export function openTeams(filename = process.env.LOOP_TEAMS_DB || join(process.c
 }
 
 let instance: ReturnType<typeof openTeams> | undefined;
+export const sharedWorkspacesEnabled = () => process.env.LOOP_WORKSPACES_DISABLED !== "1";
+
 export function teams() {
+  if (!sharedWorkspacesEnabled()) throw new RequestError(503, "Shared workspaces are unavailable on this deployment.");
   return instance ??= openTeams();
 }

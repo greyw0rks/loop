@@ -1,4 +1,4 @@
-import {RequestError} from "./team-store";
+import {RequestError, sharedWorkspacesEnabled} from "./team-store";
 
 type Customer = {id: string};
 type Session = {id: string; url: string | null; status: string};
@@ -11,7 +11,7 @@ export type Subscription = {
 };
 
 export function billingReady() {
-  return Boolean(process.env.LOOP_STRIPE_SECRET_KEY && process.env.LOOP_STRIPE_PRICE_ID && process.env.LOOP_STRIPE_WEBHOOK_SECRET);
+  return sharedWorkspacesEnabled() && Boolean(process.env.LOOP_STRIPE_SECRET_KEY && process.env.LOOP_STRIPE_PRICE_ID && process.env.LOOP_STRIPE_WEBHOOK_SECRET);
 }
 
 async function stripe<T>(path: string, fields?: Record<string, string>, idempotency?: string): Promise<T> {

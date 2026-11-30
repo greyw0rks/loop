@@ -8,7 +8,7 @@ import {short} from "./visuals";
 
 type Role = "owner" | "editor" | "viewer";
 type Team = {id: string; name: string; role: Role; billing: string};
-type Overview = {wallet: Address | null; teams: Team[]; detail?: {
+type Overview = {available?: boolean; wallet: Address | null; teams: Team[]; detail?: {
   members: {address: Address; role: Role}[]; wallets: {address: Address; label: string}[];
 }};
 
@@ -72,6 +72,8 @@ export default function TeamWorkspace({provider, watch}: {provider: EIP1193Provi
   });
   const team = overview?.teams.find((item) => item.id === teamId);
   const canEdit = team?.role === "owner" || team?.role === "editor";
+
+  if (overview?.available === false) return null;
 
   return <section className="panel team-panel">
     <div className="panel-head"><div><h2>Shared workspaces</h2><p>Watch positions with a team.</p></div><Users size={19}/></div>

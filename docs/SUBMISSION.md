@@ -12,7 +12,7 @@
 | Built with | Solidity, Reactive Omni, Base Sepolia, Foundry, Next.js, TypeScript, viem |
 | Source URL | [github.com/greyw0rks/loop](https://github.com/greyw0rks/loop) |
 | Demo video URL | [77-second public testnet demo with narration and captions](https://cdn.jsdelivr.net/gh/greyw0rks/loop@demo-narrated/docs/evidence/loop-buildathon-demo.mp4) · [MP4 in the repository](evidence/loop-buildathon-demo.mp4) |
-| Live app URL | Optional if a public web deployment is available. |
+| Live app URL | [loop-protect.vercel.app](https://loop-protect.vercel.app) |
 
 ## Short description
 

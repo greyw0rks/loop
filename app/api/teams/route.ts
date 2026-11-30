@@ -1,10 +1,11 @@
 import {isHex, verifyMessage, type Address} from "viem";
 import {address, authenticated, body, cookieName, handleError, json, origin, textValue, token} from "../../../lib/team-http";
-import {RequestError, teams} from "../../../lib/team-store";
+import {RequestError, sharedWorkspacesEnabled, teams} from "../../../lib/team-store";
 
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
+  if (!sharedWorkspacesEnabled()) return json({available: false, wallet: null, teams: []});
   try {
     const store = teams();
     const wallet = store.session(token(request));
