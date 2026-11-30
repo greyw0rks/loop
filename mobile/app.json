@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Loop",
+    "slug": "loop-protect",
+    "scheme": "loop-protect",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {"bundleIdentifier": "app.loopprotect.mobile", "supportsTablet": true},
+    "android": {"package": "app.loopprotect.mobile", "adaptiveIcon": {"foregroundImage":"./assets/icon.png", "backgroundColor":"#6955df"}}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Loop Borrowing Protection",
+  "short_name": "Loop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7fc",
+  "theme_color": "#f7f7fc",
+  "icons": [{"src":"/loop.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

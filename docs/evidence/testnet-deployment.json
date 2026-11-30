@@ -1,0 +1,35 @@
+{
+  "mode": "testnet",
+  "chainId": 84532,
+  "reactiveChainId": 5318007,
+  "deployments": {
+    "token": {
+      "address": "0x2f584d92bea2c81153f446920694f06f63056164",
+      "hash": "0x8c00b93e16002771e3dda7967451d6310edb817a58c09ba306f5278698f444bf",
+      "firstBlock": "65732878"
+    },
+    "market": {
+      "address": "0x43ed64a3c6566b46305c44faf4cd8cea6fd5eb3a",
+      "hash": "0x18bf0b0e9935ae7639afd1b31a458f25d3bdcc2df60a3b33d0c684db83d33d8f",
+      "firstBlock": "65732884"
+    },
+    "loop": {
+      "address": "0xf3da943097a138f4facbbc2473ef381dbf56c2bf",
+      "hash": "0x1281009077f0f16078e321ca0576151346be55352e6fb70c5ce61a0b2981615b",
+      "firstBlock": "65732893"
+    },
+    "reactive": {
+      "address": "0x1de74a3144759266e4e53213b3a5329529ff9935",
+      "hash": "0x232158e26042fdaeecd4a496c298dbb1410b62494dc312b983a3ea9a315a22f1",
+      "firstBlock": "9639978"
+    }
+  },
+  "token": "0x2f584d92bea2c81153f446920694f06f63056164",
+  "market": "0x43ed64a3c6566b46305c44faf4cd8cea6fd5eb3a",
+  "loop": "0xf3da943097a138f4facbbc2473ef381dbf56c2bf",
+  "reactive": "0x1de74a3144759266e4e53213b3a5329529ff9935",
+  "activationTx": "0x85836803daf6189e133baf74461d0bb6262fe332e7a11ae2ebe2c63e18d5710b",
+  "ready": true,
+  "firstBlock": "65732893",
+  "reactiveFirstBlock": "9639978"
+}

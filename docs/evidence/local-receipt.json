@@ -1,0 +1,25 @@
+{
+  "sequence": "0x1",
+  "origin": "0x51d739778b45a7836ee4bf42c4b53d13df34ee0157b66cee98e6b09e34fe6d18",
+  "reactive": "0xb43db4649c7528e7c92b223d20793a7aba2b8113a366fa6d576c73f57cf2275b",
+  "callback": "0xedea1661cb7de51c5b7d46d841e12078424b834f499bf63d0bb6a45e38a7d88f",
+  "times": [
+    "1796060319",
+    "1796060319",
+    "1796060319"
+  ],
+  "receipt": {
+    "market": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "owner": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "sequence": "1",
+    "originTx": "0x51d739778b45a7836ee4bf42c4b53d13df34ee0157b66cee98e6b09e34fe6d18",
+    "originLog": "1",
+    "policyVersion": "1",
+    "status": 0,
+    "healthBefore": "1200000000000000000",
+    "healthAfter": "1500000000000000000",
+    "amount": "1000000000000000000000",
+    "reserveAfter": "1500000000000000000000",
+    "observedAt": "1796060319"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "environment": "Base Sepolia (84532) and Reactive Lasna (5318007)",
+  "checkedAt": "2026-11-30T19:58:13.323Z",
+  "borrower": "0x06b80838C4c15B40017a5eC50428EDb7802B934b",
+  "contracts": {
+    "token": {
+      "address": "0x2f584d92bea2c81153f446920694f06f63056164",
+      "hash": "0x8c00b93e16002771e3dda7967451d6310edb817a58c09ba306f5278698f444bf",
+      "firstBlock": "65732878"
+    },
+    "market": {
+      "address": "0x43ed64a3c6566b46305c44faf4cd8cea6fd5eb3a",
+      "hash": "0x18bf0b0e9935ae7639afd1b31a458f25d3bdcc2df60a3b33d0c684db83d33d8f",
+      "firstBlock": "65732884"
+    },
+    "loop": {
+      "address": "0xf3da943097a138f4facbbc2473ef381dbf56c2bf",
+      "hash": "0x1281009077f0f16078e321ca0576151346be55352e6fb70c5ce61a0b2981615b",
+      "firstBlock": "65732893"
+    },
+    "reactive": {
+      "address": "0x1de74a3144759266e4e53213b3a5329529ff9935",
+      "hash": "0x232158e26042fdaeecd4a496c298dbb1410b62494dc312b983a3ea9a315a22f1",
+      "firstBlock": "9639978"
+    }
+  },
+  "subscriptionActivation": "0x85836803daf6189e133baf74461d0bb6262fe332e7a11ae2ebe2c63e18d5710b",
+  "faucetTransaction": "0x9e84be2b6eb374a2656c3b4313c705ae369848730d76c4daa656c99df7785464",
+  "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "risk": {
+    "transaction": "0xf4bd89d75ff662fa3f59785f38e7163c50380e2cefada561ab964fdcd90f7701",
+    "block": "65733771",
+    "blockTimestamp": "1796068623",
+    "logIndex": 1,
+    "sequence": "1"
+  },
+  "reactive": {
+    "transaction": "0x4eaaba270dbacec90bd72ba3307530315caa3bd21fd6eeb9cc89d0b62b52c2d0",
+    "block": "9640043",
+    "blockTimestamp": "1796068622"
+  },
+  "callback": {
+    "transaction": "0xc067307020f31882d3065ffc3e495606a57b508eaba2aa4e2490ad0547768328",
+    "block": "65733777",
+    "blockTimestamp": "1796068624",
+    "gasUsed": "195837"
+  },
+  "outcome": {
+    "repaidDUSD": "1000",
+    "healthBefore": "1.2",
+    "healthAfter": "1.5",
+    "remainingDebtDUSD": "4000",
+    "remainingReserveDUSD": "1500"
+  },
+  "timing": {
+    "baseInclusionDeltaSeconds": 1,
+    "samples": 1
+  },
+  "providers": {
+    "callbackEscrowETH": "0.0019984037966",
+    "reactiveEscrowLREACT": "0.9870773",
+    "callbackDebtETH": "0",
+    "reactiveDebtLREACT": "0"
+  }
+}

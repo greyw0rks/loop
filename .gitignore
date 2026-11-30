@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+cache/
+broadcast/
+.env*
+!.env.example
+.data/
+playwright-report/
+test-results/
+*.tsbuildinfo
+/mobile/dist/
+/mobile/.expo/
+/mobile/android/
+/mobile/ios/

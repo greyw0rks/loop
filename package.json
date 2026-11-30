@@ -1,0 +1,41 @@
+{
+  "name": "loop-protect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "demo": "node scripts/demo.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "webhooks": "node scripts/worker.mjs",
+    "verify:browser": "node scripts/browser-check.mjs",
+    "deploy:testnet": "node --env-file=.env scripts/demo.mjs --testnet",
+    "verify:testnet": "node --env-file=.env scripts/testnet-evidence.mjs",
+    "prepare:testnet": "node --env-file-if-exists=.env scripts/testnet-accounts.mjs",
+    "fund:lasna": "node --env-file-if-exists=.env scripts/testnet-accounts.mjs fund-lasna",
+    "preflight:mainnet": "node --env-file-if-exists=.env scripts/mainnet-readiness.mjs",
+    "signal:mainnet": "node --env-file-if-exists=.env scripts/signal-mainnet.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.0",
+    "@fontsource-variable/quicksand": "^5.3.0",
+    "@openzeppelin/contracts": "5.4.0",
+    "@walletconnect/ethereum-provider": "^2.26.1",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "viem": "^2.39.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,25 @@
+services:
+  loop:
+    build:
+      context: ..
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3094:3000"
+    environment:
+      LOOP_APP_URL: ${LOOP_APP_URL:?Set the public HTTPS origin}
+      LOOP_TEAMS_DB: /var/lib/loop/teams.sqlite
+      LOOP_STRIPE_SECRET_KEY: ${LOOP_STRIPE_SECRET_KEY:-}
+      LOOP_STRIPE_PRICE_ID: ${LOOP_STRIPE_PRICE_ID:-}
+      LOOP_STRIPE_WEBHOOK_SECRET: ${LOOP_STRIPE_WEBHOOK_SECRET:-}
+      LOOP_WALLETCONNECT_ID: ${LOOP_WALLETCONNECT_ID:-}
+      LOOP_BASE_RPC: ${LOOP_BASE_RPC:-https://sepolia.base.org}
+      LOOP_LASNA_RPC: ${LOOP_LASNA_RPC:-https://lasna-rpc.rnk.dev}
+    volumes:
+      - workspace:/var/lib/loop
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  workspace:

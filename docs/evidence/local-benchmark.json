@@ -1,0 +1,393 @@
+{
+  "environment": "Isolated Anvil. Local sender injection and callback transport. No public testnet timing.",
+  "resolution": "Wall-clock measured from receipt return for origin to confirmed callback. Block timestamps recorded separately.",
+  "baseline": "Modeled 2,000 ms polling delay with uniform phases added to the same measured processing time.",
+  "attempts": 25,
+  "expectedRepayments": 20,
+  "observedRepayments": 20,
+  "eventRelay": {
+    "p50Ms": 90,
+    "p95Ms": 194
+  },
+  "pollingModel": {
+    "p50Ms": 1019,
+    "p95Ms": 2010
+  },
+  "cases": [
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1330",
+      "debtRepaid": "1453.333333333333333334",
+      "origin": "0x6f8a5aba3d27d0d20a29ea37e867ba219874d3612c5236d87eb6107b7428eeef",
+      "reactive": "0xaeb9d6058b84b832be37f1dd589adf7c1e5a519fc6175188884af130972244c0",
+      "callback": "0x1c734409a7f9fb896ba130769c9e87debe31f17059130f1f641ab92629fdff52",
+      "elapsedMs": 158,
+      "blockTimestamps": [
+        1796059916,
+        1796059916,
+        1796059916
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1374",
+      "debtRepaid": "1336",
+      "origin": "0xbee5967cd4a5e407cb6d592bf8d878290d8e728ee66b091358e8025c3382c1d6",
+      "reactive": "0x9c2a1b4b1e7406c38a661f8216a97fe0945456b5a6830d3b46a2b5b8a794bb2b",
+      "callback": "0x7d832a9551bfa15edfd80f9c289b23b739744f2879b471f8345a0b94c62018bd",
+      "elapsedMs": 86,
+      "blockTimestamps": [
+        1796059916,
+        1796059916,
+        1796059916
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1418",
+      "debtRepaid": "1218.666666666666666667",
+      "origin": "0x0cdec49854e5817a8bdeab0f6c6b55a59b1fc0929561a98b5a8a96ff45e9c9e9",
+      "reactive": "0x8a02075781d4a51d5494174e86e0a3ebd37510832911ecc98a56daec4a835e86",
+      "callback": "0x43ba89f3b2098dfdef43e1be85cb3f1960b05f5b399490936ad6cd506a1ec03a",
+      "elapsedMs": 111,
+      "blockTimestamps": [
+        1796059917,
+        1796059917,
+        1796059917
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1462",
+      "debtRepaid": "1101.333333333333333334",
+      "origin": "0x4b30693c69db00a4848a16d9375b884120dd3e2f255551e295df6c4218f09bca",
+      "reactive": "0x139babcc81b60bab3bd2a99b78306f96c71383dfac77cb158bc9ec523f8cbd12",
+      "callback": "0xef3eb39ea2e30704b34474f560dd37f5981dcb5e5ecdc7a2e3d2ca122674a1fc",
+      "elapsedMs": 138,
+      "blockTimestamps": [
+        1796059917,
+        1796059917,
+        1796059917
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1506",
+      "debtRepaid": "984",
+      "origin": "0x2449fad7b36d1e1ad00c9f3a4cfe64225dbaf825ee7669328fe476aff604b8a4",
+      "reactive": "0xd9f81780b446654655834d68e1071bdf82883a6e1ca89657594bc3edea4afc4c",
+      "callback": "0x1b1e43735b4f67c1f562711244e42e36cdf6abcbca742b0a7c90348881666db7",
+      "elapsedMs": 131,
+      "blockTimestamps": [
+        1796059918,
+        1796059918,
+        1796059918
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1330",
+      "debtRepaid": "1453.333333333333333334",
+      "origin": "0xc504e56d3f1fe8204a9a14291332ab9475c1b4541fc94dd31b00df95133f67e9",
+      "reactive": "0xb3cacdb877974199bfbbb3c0abf6f8e1c3202bae4db1c81516ea42ae8a89382c",
+      "callback": "0x736cc50754655665ca89fd311a4078add5666d07d13e89a30ee0c41d194172cb",
+      "elapsedMs": 131,
+      "blockTimestamps": [
+        1796059918,
+        1796059918,
+        1796059918
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1374",
+      "debtRepaid": "1336",
+      "origin": "0xe43facda7f099db8f857d940518ce4fcaf7e14fd2eb4b28faac9c48d7168e5d3",
+      "reactive": "0x341da73925007be5c25d074b7d271c3a6c2228f315db720f947364981a9d2ede",
+      "callback": "0x3b950c8a12568b6d09e84054ab6233df22de8ff24f5726444555b175e14b2989",
+      "elapsedMs": 70,
+      "blockTimestamps": [
+        1796059919,
+        1796059919,
+        1796059919
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1418",
+      "debtRepaid": "1218.666666666666666667",
+      "origin": "0x0ab8d335bd62eaaa481e5aa2ef1e64b7f596f11f9c0c07a34f72594d2ba04237",
+      "reactive": "0x5a0fc35667106bae14a44f3f2b73e8e4f0cbde2cb2709be5f39b409c2f0ca1bf",
+      "callback": "0x27647be9963a0132df90d3c98da75bdaa0a25d9e2468305bc3426aabff4255fc",
+      "elapsedMs": 97,
+      "blockTimestamps": [
+        1796059919,
+        1796059919,
+        1796059919
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1462",
+      "debtRepaid": "1101.333333333333333334",
+      "origin": "0x7bcbad08075a0f5d2c9b47bb8039a06b6b1e4d9422c4cfe9a71c0233a5afe6e3",
+      "reactive": "0x13dcfea1a1e1a1adbe075db6a1526505d6ba0cefe88c5243bdf06e7b0fcf5dd4",
+      "callback": "0xba9a7f503e33096b98196fad0e4db4b33cc852da14e82a3df8d2b86e7c2cda00",
+      "elapsedMs": 72,
+      "blockTimestamps": [
+        1796059919,
+        1796059919,
+        1796059919
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1506",
+      "debtRepaid": "984",
+      "origin": "0xe82101d3532d70449d051f534e3117bebc1f714af43d4559ffe68a9c94be9ec4",
+      "reactive": "0xbe5c06b0887decf0a13dc6392dcf99ea49fae3151a18288b8e0ae67879362ff4",
+      "callback": "0x305a44fcbc7b534c14e98dd193e2e73494f8475c06d76f55df86dd36c90eec63",
+      "elapsedMs": 69,
+      "blockTimestamps": [
+        1796059920,
+        1796059920,
+        1796059920
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1330",
+      "debtRepaid": "1453.333333333333333334",
+      "origin": "0x49073f9503d239ae74bd7ab26c81548675874e82f6a2bb74c8606543ce868ad0",
+      "reactive": "0xa25bd3aa8f501c8534008444470760a988fac1489e8f2bc19f20455e685feff5",
+      "callback": "0x139c275251aab3dfb035f66e0c46935fdcdac971f47d29181ec94e5c696c9526",
+      "elapsedMs": 78,
+      "blockTimestamps": [
+        1796059920,
+        1796059920,
+        1796059920
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1374",
+      "debtRepaid": "1336",
+      "origin": "0x463416bcc758016baceb6821df133e2bc596547c37cb1e5bd3fc730d8da59258",
+      "reactive": "0xc4961e0c5eb97d58661b344c80f051b09bb2282db9116cded188db1167d93843",
+      "callback": "0x6754e401aeab03b1274bedb9e8a7e946fe6de50fbf9637ea98b7845f1adf7899",
+      "elapsedMs": 83,
+      "blockTimestamps": [
+        1796059921,
+        1796059921,
+        1796059921
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1418",
+      "debtRepaid": "1218.666666666666666667",
+      "origin": "0x0c9c3289cdc7c467f71951ef0c63a9e0072d3fbb2f8230fe668d3dd553756368",
+      "reactive": "0x6dd0c48b83d226fdaec2ee597052b392c3267ace7679b197aaa808ca2478e15d",
+      "callback": "0xfbf2cb6336f3cf12cdda56fd80effa840fcec5a09bfbc021111370773a35b928",
+      "elapsedMs": 108,
+      "blockTimestamps": [
+        1796059921,
+        1796059921,
+        1796059921
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1462",
+      "debtRepaid": "1101.333333333333333334",
+      "origin": "0x06039436ee41ab1e3391b32fc06f008e7162775739f82f5a497bc8ec7358d246",
+      "reactive": "0xdad4c61db54289c106e839bc7621534d7cb6d92d6ce1dd6397aaef8f43d2c290",
+      "callback": "0xddb7dcf2398c9030f4a0a2fbb3dcfcda02ef1765978a14e94eaed3360ba2a25a",
+      "elapsedMs": 194,
+      "blockTimestamps": [
+        1796059921,
+        1796059921,
+        1796059921
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1506",
+      "debtRepaid": "984",
+      "origin": "0x1565b5f010706a05e2b4c173c0df8adf246ccc8fc81fcd5ed24acd7ee92237c1",
+      "reactive": "0xdd16a52d9405c382ff8aaa0e85c7a39efb63d12ba29470b34ab9c382e331bd6b",
+      "callback": "0xde6c7db79c7e9375356384b56761556ef3543b9cd932f9e4af15a97730b34930",
+      "elapsedMs": 66,
+      "blockTimestamps": [
+        1796059922,
+        1796059922,
+        1796059922
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1330",
+      "debtRepaid": "1453.333333333333333334",
+      "origin": "0xea08f202218c0b3d4b172b6c86d90636070cd915e78b0772633a7bd861fd8806",
+      "reactive": "0x088ac0a2428dcdc45655d935be184dd2228fbf40ef923535f11131bfdb3b8f11",
+      "callback": "0x5ab7a30f60a5bc05b7fc4ab2d52478361b6b3bb3ca27a5e03e67558d3ff6d96b",
+      "elapsedMs": 187,
+      "blockTimestamps": [
+        1796059922,
+        1796059922,
+        1796059923
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1374",
+      "debtRepaid": "1336",
+      "origin": "0x7e49a945da12795efbf0daacd424a2f7e24c85c76cf17d5495e1caa6a023af40",
+      "reactive": "0xb641c271ce25b736e0cad5414efd382c8b88afb530f324f2f5b405e4250b68aa",
+      "callback": "0x66d2e5cad4db50f087085d677b3ed0c342f49193960dae5ed2c3ed612d77caf1",
+      "elapsedMs": 428,
+      "blockTimestamps": [
+        1796059923,
+        1796059923,
+        1796059923
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1418",
+      "debtRepaid": "1218.666666666666666667",
+      "origin": "0x65a59451c0891185b1fbcdf9266ebd710223ce653ef8cb3db7723ef4d736868b",
+      "reactive": "0x3c7a9bb9f356c86db29faef4037642786fca3c89856def98c4e5beed0459da3a",
+      "callback": "0x2d491e97fcd89f38b154547a4d4621c7ea1007ee519ac14c7b31f916e778f6ac",
+      "elapsedMs": 84,
+      "blockTimestamps": [
+        1796059924,
+        1796059924,
+        1796059924
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1462",
+      "debtRepaid": "1101.333333333333333334",
+      "origin": "0x93b924502b7500a207c8be97c8f6e1a0704eadffb167676881142ed0e721742f",
+      "reactive": "0x3a9b168f5fcd381b019aefb9397e95d26bdad6f51d9f556e02f21158edc658d2",
+      "callback": "0xc545813eb85075d3e55fdb7ca539cb15c331f640fd0c1670b6f4043498e61fbb",
+      "elapsedMs": 90,
+      "blockTimestamps": [
+        1796059924,
+        1796059924,
+        1796059924
+      ]
+    },
+    {
+      "scenario": "repay",
+      "outcome": 0,
+      "price": "1506",
+      "debtRepaid": "984",
+      "origin": "0x24038bead3f984911f6c4711510540e53805ce4b6379df29390efc1ae7e7b1bb",
+      "reactive": "0x488cb8587d24a1ad6ba6b5fca478b3e353fffaf8a9cf3b866beee84fb1e1b931",
+      "callback": "0x8c846290883a9ade9fd8ab5d2528032b0770f78f0584b8ebe9e720a23533d72c",
+      "elapsedMs": 60,
+      "blockTimestamps": [
+        1796059926,
+        1796059926,
+        1796059926
+      ]
+    },
+    {
+      "scenario": "recovered",
+      "outcome": 2,
+      "price": "1500",
+      "debtRepaid": "0",
+      "origin": "0xc848d4a4defe8bd3ae0e2258101b49ef01042b2b9da4957d41de4d3e639eb174",
+      "reactive": "0x5d7ee567ea0b072b53a5b3ffca21e2e85f3e068a805b19e9cccbe6481069cdff",
+      "callback": "0x244e7fd2fefa8f98792aa11268bd895523d7693b57f2d9b7e6757184b04a8733",
+      "elapsedMs": 99,
+      "blockTimestamps": [
+        1796059926,
+        1796059926,
+        1796059926
+      ]
+    },
+    {
+      "scenario": "revoked",
+      "outcome": 8,
+      "price": "1500",
+      "debtRepaid": "0",
+      "origin": "0xcfb44ac8a5126b6e7d5228e3b0b670b85b599f36ea4a134cbbd09bbb54c9a15b",
+      "reactive": "0xaa157df8b295c214f1dfd7451880670c6af5e76b9af8b09fa0908972bdba0a50",
+      "callback": "0xefa64760d8104a69e034a51f57323fbe0cd4192e089787db1b19351b301b8e99",
+      "elapsedMs": 286,
+      "blockTimestamps": [
+        1796059928,
+        1796059928,
+        1796059928
+      ]
+    },
+    {
+      "scenario": "expired",
+      "outcome": 5,
+      "price": "1500",
+      "debtRepaid": "0",
+      "origin": "0xb629b6f0df977f70957027ba045ced526ca6f43d740a68cd6d123925f1800fd9",
+      "reactive": "0xe3be780117e4a491560afcb387b5d2a581ef4a855e4e0c3534fe1c695215e199",
+      "callback": "0xfd05cd9af95c2b161f71a09acede89d79a5bb5cde93c7192579e7bcd26aa81b3",
+      "elapsedMs": 211,
+      "blockTimestamps": [
+        1796059929,
+        1796060050,
+        1796060050
+      ]
+    },
+    {
+      "scenario": "underfunded",
+      "outcome": 7,
+      "price": "1500",
+      "debtRepaid": "0",
+      "origin": "0x7a4b5461d86597be1406880ebfdc762623b4ae1b1331acc3dc6053dd3a64fa57",
+      "reactive": "0x340f4b9a2bafe0283fbb07f7d15d2e95ebefd469e65707d10ee697b5a3993ece",
+      "callback": "0x4eea4cc453ed028b6de0811aded3d36266e541ca51885fc16e310aca8433bae4",
+      "elapsedMs": 69,
+      "blockTimestamps": [
+        1796060052,
+        1796060053,
+        1796060053
+      ]
+    },
+    {
+      "scenario": "replay",
+      "outcome": 9,
+      "price": "1500",
+      "debtRepaid": "0",
+      "origin": "0x43ea2609de940d3627ea9cb63e6b1389fa93db6201c1d4c07cbf67ed955f4ff7",
+      "reactive": "0x5f8d43070f72632d6815d18ca704dba079cae8c7d7eb08f2217893fb2e1a36fa",
+      "callback": "0x5ecddd8859cbd1e08debc81f4cb94d4778f8135fee2323b7333ab09d270caa0b",
+      "elapsedMs": 209,
+      "blockTimestamps": [
+        1796060053,
+        1796060053,
+        1796060053
+      ]
+    }
+  ]
+}

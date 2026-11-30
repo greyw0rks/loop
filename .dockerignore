@@ -1,0 +1,12 @@
+.env*
+.git
+.atlas
+.data
+.next
+node_modules
+mobile
+cache
+out
+test-results
+playwright-report
+*.tsbuildinfo
