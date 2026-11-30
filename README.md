@@ -4,7 +4,7 @@ Loop uses Reactive Omni to automatically repay debt from borrower-funded reserve
 
 Built for **Every Second Counts**. The demo market models WETH collateral and dUSD debt.
 
-[60-second demo](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-submission-draft.mp4) · [Buildathon submission kit](docs/SUBMISSION.md)
+[Public testnet demo](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-buildathon-demo.mp4) · [Buildathon submission kit](docs/SUBMISSION.md)
 
 ## Local demo
 

@@ -11,8 +11,8 @@
 | License | MIT |
 | Built with | Solidity, Reactive Omni, Base Sepolia, Foundry, Next.js, TypeScript, viem |
 | Source URL | [github.com/greyw0rks/loop](https://github.com/greyw0rks/loop) |
-| Demo video URL | [60-second captioned demo](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-submission-draft.mp4) · [MP4 in the repository](evidence/loop-submission-draft.mp4) |
-| Live app URL | Optional if a public web deployment is available. The local preview is for recording and review. |
+| Demo video URL | [Captioned public testnet demo](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-buildathon-demo.mp4) · [MP4 in the repository](evidence/loop-buildathon-demo.mp4) |
+| Live app URL | Optional if a public web deployment is available. |
 
 ## Short description
 
@@ -40,7 +40,7 @@ We had to handle the possibility that a position could recover, a user could rev
 
 ### What worked
 
-In a verified public run, the callback repaid **1,000 dUSD**. Debt fell from **5,000 to 4,000 dUSD**, and the health factor rose from **1.20 to 1.50**. The two Base Sepolia blocks were six blocks and **one timestamp second** apart. This was one observed inclusion interval using a simulated market and test tokens.
+In the recorded public run, the callback repaid **1,000 dUSD**. Debt fell from **5,000 to 4,000 dUSD**, and the health factor rose from **1.20 to 1.50**. The origin and callback were six Base Sepolia blocks apart, with a **two-second block timestamp difference**. The demo uses a simulated market and test tokens.
 
 ### What’s next
 
@@ -48,13 +48,13 @@ Measure more public runs across network conditions and test the repayment path w
 
 ## Public proof for judges
 
-Match the origin transaction hash and log index 1 to the Lasna request. In the repayment transaction, find the `RescueReceipt` for sequence 1.
+Match the origin transaction hash and log index 2 to the Lasna request. In the repayment transaction, find the `RescueReceipt` for sequence 2.
 
 | Step | Network | Public transaction |
 | --- | --- | --- |
-| Risk signal | Base Sepolia | [0xf4bd…7701](https://sepolia.basescan.org/tx/0xf4bd89d75ff662fa3f59785f38e7163c50380e2cefada561ab964fdcd90f7701) |
-| Reactive callback request | Lasna | [0x4eaa…c2d0](https://lasna.reactscan.net/tx/0x4eaaba270dbacec90bd72ba3307530315caa3bd21fd6eeb9cc89d0b62b52c2d0) |
-| Authenticated repayment | Base Sepolia | [0xc067…8328](https://sepolia.basescan.org/tx/0xc067307020f31882d3065ffc3e495606a57b508eaba2aa4e2490ad0547768328) |
+| Risk signal | Base Sepolia | [0xfeed…8e7c](https://sepolia.basescan.org/tx/0xfeed5cb54d149ce8f7efb90bfcdab34b5d9d9e28bb0757d7d5f3a201a02c8e7c) |
+| Reactive callback request | Lasna | [0xb47e…36b2](https://lasna.reactscan.net/tx/0xb47e4657b002a7ace2b48356b7c4c4aaa6f9be30295be7f9bcd207ddc1af36b2) |
+| Authenticated repayment | Base Sepolia | [0xcfba…995d](https://sepolia.basescan.org/tx/0xcfbad4603cb6cbbfaf8a688f38c31a524cec618a43d08332451d3d25bac7995d) |
 
 | Contract | Network | Address |
 | --- | --- | --- |
@@ -63,13 +63,11 @@ Match the origin transaction hash and log index 1 to the Lasna request. In the r
 | dUSD test token | Base Sepolia | `0x2f584d92bea2c81153f446920694f06f63056164` |
 | LoopReactive | Lasna | `0x1de74a3144759266e4e53213b3a5329529ff9935` |
 
-The [judge verification guide](TESTNET.md) identifies the emitted logs and the official callback proxy. The [receipt records](evidence/reactive-live.json) and [deployment manifest](evidence/testnet-deployment.json) contain the full hashes, block numbers, and results.
+The [judge verification guide](TESTNET.md) describes both public runs. The [recorded run receipts](evidence/buildathon-run.json) and [deployment manifest](evidence/testnet-deployment.json) contain the full hashes, block numbers, and results.
 
-## Demo narration
+## Demo walkthrough
 
-The 60-second draft is silent with on-screen captions. It shows a local walkthrough followed by the public testnet receipts.
-
-> Loop protects a borrowing position while the borrower is away. The borrower funds a reserve and sets an upper limit on how much Loop can spend. In this local walkthrough, a price shock crosses the health-factor trigger. The public testnet proof is the same sequence on Base Sepolia and Lasna. Base Sepolia emits the risk signal. Reactive Omni requests the callback. Base Sepolia receives it and Loop repays one thousand test dUSD, moving health from 1.20 to 1.50. The origin and callback block timestamps differ by one second in this run. The three explorer receipts let you verify the result independently.
+The captioned walkthrough uses a dedicated Base Sepolia recording wallet. It shows the wallet connection and network switch, a 2,500 dUSD reserve deposit, a 1.25 trigger and 1.50 recovery target, and a 25% simulated price drop. The Activity screen opens the actual repayment receipt and shows the three linked transactions. The final frame lists their full hashes.
 
 ## Before sending
 

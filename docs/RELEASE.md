@@ -14,7 +14,7 @@
 ## Verified on public testnet
 
 - The Loop contracts are deployed on Base Sepolia and Lasna. The funded Lasna subscription is active.
-- The official Omni proxy delivered a public callback that repaid 1,000 dUSD and moved health from 1.20 to 1.50. The Base timestamp delta was one second. [Public receipts and addresses](TESTNET.md)
+- The official Omni proxy delivered two verified public callbacks that each repaid 1,000 dUSD and moved health from 1.20 to 1.50. The Base block timestamp differences were one and two seconds. [Public receipts and addresses](TESTNET.md)
 
 ## Outstanding for the buildathon
 

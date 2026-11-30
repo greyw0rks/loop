@@ -1,5 +1,19 @@
 # Loop public testnet evidence
 
+## Buildathon demo run
+
+The recorded walkthrough uses a dedicated Base Sepolia wallet and the public Reactive Omni subscription. The wallet deposited 2,500 test dUSD, activated a 1.25 health-factor trigger, then applied a 25% price drop in the simulated market. The callback repaid 1,000 dUSD and moved health from 1.20 to 1.50. The origin and callback were six Base blocks and two Base timestamp seconds apart.
+
+| Step | Public transaction |
+| --- | --- |
+| Base Sepolia `RiskSignal`, log index 2 and sequence 2 | [0xfeed…8e7c](https://sepolia.basescan.org/tx/0xfeed5cb54d149ce8f7efb90bfcdab34b5d9d9e28bb0757d7d5f3a201a02c8e7c) |
+| Lasna `CallbackRequested`, matching origin hash and log index | [0xb47e…36b2](https://lasna.reactscan.net/tx/0xb47e4657b002a7ace2b48356b7c4c4aaa6f9be30295be7f9bcd207ddc1af36b2) |
+| Base Sepolia `RescueReceipt`, sequence 2 and status 0 | [0xcfba…995d](https://sepolia.basescan.org/tx/0xcfbad4603cb6cbbfaf8a688f38c31a524cec618a43d08332451d3d25bac7995d) |
+
+[Public demo video](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-buildathon-demo.mp4) · [Wallet setup and receipt evidence JSON](evidence/buildathon-run.json)
+
+## First public run
+
 Loop completed an automated rescue on November 30, 2026. A simulated collateral price change on Base Sepolia emitted a risk signal. Reactive Lasna requested the callback. The official Omni proxy delivered it to Loop on Base Sepolia.
 
 | Step | Network | Transaction |

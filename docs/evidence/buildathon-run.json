@@ -1,0 +1,60 @@
+{
+  "environment": "Base Sepolia (84532) and Reactive Lasna (5318007)",
+  "checkedAt": "2026-11-30T21:38:36.773Z",
+  "borrower": "0xa1a4274337029a7b8188aad99a1a6204f18a4362",
+  "transactions": [
+    {
+      "function": "open",
+      "hash": "0xde13416ceb7ff3b035929b89966abdd98b7ece0d0c8604f558155ab7744da207"
+    },
+    {
+      "function": "faucet",
+      "hash": "0xeb078b723c00143d01182a21c64250244280832293ed67ace4e0f882893262a9"
+    },
+    {
+      "function": "approve",
+      "hash": "0xf8303330fe09d672b838debe39a60f6a3c5ccbe3cd2a1af12d9e29263d5ec598"
+    },
+    {
+      "function": "deposit",
+      "hash": "0xfce69ea3fe21a6065824283dcd5ffa836dbd8dbebbcfee259e489152cd59b006"
+    },
+    {
+      "function": "configure",
+      "hash": "0xf6c088fd9e4fb26fb601876a4c7d81bed47f46da86feef0d89d133b3572c18b7"
+    },
+    {
+      "function": "setPrice",
+      "hash": "0xfeed5cb54d149ce8f7efb90bfcdab34b5d9d9e28bb0757d7d5f3a201a02c8e7c"
+    }
+  ],
+  "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "risk": {
+    "transaction": "0xfeed5cb54d149ce8f7efb90bfcdab34b5d9d9e28bb0757d7d5f3a201a02c8e7c",
+    "block": "65763875",
+    "blockTimestamp": "1796074643",
+    "logIndex": 2,
+    "sequence": "2"
+  },
+  "reactive": {
+    "transaction": "0xb47e4657b002a7ace2b48356b7c4c4aaa6f9be30295be7f9bcd207ddc1af36b2",
+    "block": "9645631",
+    "blockTimestamp": "1796074643"
+  },
+  "callback": {
+    "transaction": "0xcfbad4603cb6cbbfaf8a688f38c31a524cec618a43d08332451d3d25bac7995d",
+    "block": "65763881",
+    "blockTimestamp": "1796074645",
+    "gasUsed": "178737"
+  },
+  "outcome": {
+    "repaidDUSD": "1000",
+    "healthBefore": "1.2",
+    "healthAfter": "1.5",
+    "remainingDebtDUSD": "4000",
+    "remainingReserveDUSD": "1500"
+  },
+  "timing": {
+    "baseInclusionDeltaSeconds": 2
+  }
+}
