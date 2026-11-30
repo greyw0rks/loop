@@ -10,7 +10,7 @@ The recorded walkthrough uses a dedicated Base Sepolia wallet and the public Rea
 | Lasna `CallbackRequested`, matching origin hash and log index | [0xb47e…36b2](https://lasna.reactscan.net/tx/0xb47e4657b002a7ace2b48356b7c4c4aaa6f9be30295be7f9bcd207ddc1af36b2) |
 | Base Sepolia `RescueReceipt`, sequence 2 and status 0 | [0xcfba…995d](https://sepolia.basescan.org/tx/0xcfbad4603cb6cbbfaf8a688f38c31a524cec618a43d08332451d3d25bac7995d) |
 
-[Public demo video](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-buildathon-demo.mp4) · [Wallet setup and receipt evidence JSON](evidence/buildathon-run.json)
+[Narrated demo video](https://cdn.jsdelivr.net/gh/greyw0rks/loop@demo-narrated/docs/evidence/loop-buildathon-demo.mp4) · [Wallet setup and receipt evidence JSON](evidence/buildathon-run.json)
 
 ## First public run
 

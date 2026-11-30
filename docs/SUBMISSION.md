@@ -11,7 +11,7 @@
 | License | MIT |
 | Built with | Solidity, Reactive Omni, Base Sepolia, Foundry, Next.js, TypeScript, viem |
 | Source URL | [github.com/greyw0rks/loop](https://github.com/greyw0rks/loop) |
-| Demo video URL | [Captioned public testnet demo](https://cdn.jsdelivr.net/gh/greyw0rks/loop@main/docs/evidence/loop-buildathon-demo.mp4) · [MP4 in the repository](evidence/loop-buildathon-demo.mp4) |
+| Demo video URL | [77-second public testnet demo with narration and captions](https://cdn.jsdelivr.net/gh/greyw0rks/loop@demo-narrated/docs/evidence/loop-buildathon-demo.mp4) · [MP4 in the repository](evidence/loop-buildathon-demo.mp4) |
 | Live app URL | Optional if a public web deployment is available. |
 
 ## Short description
@@ -67,7 +67,7 @@ The [judge verification guide](TESTNET.md) describes both public runs. The [reco
 
 ## Demo walkthrough
 
-The captioned walkthrough uses a dedicated Base Sepolia recording wallet. It shows the wallet connection and network switch, a 2,500 dUSD reserve deposit, a 1.25 trigger and 1.50 recovery target, and a 25% simulated price drop. The Activity screen opens the actual repayment receipt and shows the three linked transactions. The final frame lists their full hashes.
+The walkthrough uses a dedicated Base Sepolia recording wallet and includes English narration and on-screen captions. It shows the wallet connection and network switch, a 2,500 dUSD reserve deposit, a 1.25 trigger and 1.50 recovery target, and a 25% simulated price drop. The Activity screen opens the actual repayment receipt and shows the three linked transactions. The final frame lists their full hashes.
 
 ## Before sending
 
